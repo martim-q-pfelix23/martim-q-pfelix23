@@ -63,6 +63,7 @@ Rather than treating fraud review as only a classification problem, FraudOps stu
 | Project | What it demonstrates |
 |---|---|
 | **[Predictive & Prescriptive Retail System](https://github.com/martim-q-pfelix23/predictive-prescriptive-retail-system)** | End-to-end retail decision support combining multivariate demand forecasting, metaheuristic optimization and an interactive **R Shiny** application. |
+| **[ERCP Fluoroscopy Deep Learning](https://github.com/martim-q-pfelix23/ercp-fluoroscopy-deep-learning)** | Leakage-aware medical image classification using **PyTorch**, transfer learning, **VAE-based augmentation**, specialist models, ensemble learning and **Grad-CAM** interpretability. |
 | **[Traffic Forecasting in Porto](https://github.com/martim-q-pfelix23/Traffic-Forecasting-in-Porto)** | Temporal machine learning for urban traffic congestion prediction using traffic, time and weather data, extensive feature engineering and model comparison. |
 | **[Digital Wellness Analytics](https://github.com/martim-q-pfelix23/Digital-Wellness-Analytics-CRISP-DM-End-to-End-Project)** | End-to-end **CRISP-DM** data science project covering classification, regression, clustering and interactive **Power BI** analytics. |
 
